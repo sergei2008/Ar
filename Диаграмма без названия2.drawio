@@ -1,0 +1,123 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="zzyErKGtA9N2PUkg69iQ">
+    <mxGraphModel dx="1493" dy="826" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="A" parent="1" style="text;html=1;align=center;fontSize=14;fontStyle=1" value="A" vertex="1">
+          <mxGeometry height="30" width="30" x="30" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="B" parent="1" style="text;html=1;align=center;fontSize=14;fontStyle=1" value="B" vertex="1">
+          <mxGeometry height="30" width="30" x="30" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="C" parent="1" style="text;html=1;align=center;fontSize=14;fontStyle=1" value="C" vertex="1">
+          <mxGeometry height="30" width="30" x="30" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="D" parent="1" style="text;html=1;align=center;fontSize=14;fontStyle=1" value="D" vertex="1">
+          <mxGeometry height="30" width="30" x="30" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="NA" parent="1" style="shape=rect;whiteSpace=wrap;html=1;rounded=0;fontSize=16" value="1" vertex="1">
+          <mxGeometry height="50" width="50" x="110" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="NAd" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff" value="" vertex="1">
+          <mxGeometry height="14" width="14" x="160" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="NB" parent="1" style="shape=rect;whiteSpace=wrap;html=1;rounded=0;fontSize=16" value="1" vertex="1">
+          <mxGeometry height="50" width="50" x="110" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="NBd" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff" value="" vertex="1">
+          <mxGeometry height="14" width="14" x="160" y="308" as="geometry" />
+        </mxCell>
+        <mxCell id="NC" parent="1" style="shape=rect;whiteSpace=wrap;html=1;rounded=0;fontSize=16" value="1" vertex="1">
+          <mxGeometry height="50" width="50" x="110" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="NCd" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff" value="" vertex="1">
+          <mxGeometry height="14" width="14" x="160" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="OR1" parent="1" style="shape=rect;whiteSpace=wrap;html=1;rounded=0;fontSize=18;fontStyle=1" value="1" vertex="1">
+          <mxGeometry height="70" width="60" x="230" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AND1" parent="1" style="shape=rect;whiteSpace=wrap;html=1;rounded=0;fontSize=18;fontStyle=1" value="&amp;" vertex="1">
+          <mxGeometry height="80" width="60" x="230" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="OR2" parent="1" style="shape=rect;whiteSpace=wrap;html=1;rounded=0;fontSize=18;fontStyle=1" value="1" vertex="1">
+          <mxGeometry height="90" width="60" x="360" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="OR3" parent="1" style="shape=rect;whiteSpace=wrap;html=1;rounded=0;fontSize=18;fontStyle=1" value="1" vertex="1">
+          <mxGeometry height="70" width="60" x="230" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="OR4" parent="1" style="shape=rect;whiteSpace=wrap;html=1;rounded=0;fontSize=18;fontStyle=1" value="1" vertex="1">
+          <mxGeometry height="70" width="60" x="230" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="AND2" parent="1" style="shape=rect;whiteSpace=wrap;html=1;rounded=0;fontSize=18;fontStyle=1" value="&amp;" vertex="1">
+          <mxGeometry height="100" width="60" x="360" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="OR5" parent="1" style="shape=rect;whiteSpace=wrap;html=1;rounded=0;fontSize=18;fontStyle=1" value="1" vertex="1">
+          <mxGeometry height="190" width="60" x="500" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="OUT" parent="1" style="text;html=1;align=center;fontSize=16;fontStyle=1" value="F" vertex="1">
+          <mxGeometry height="30" width="30" x="610" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="A" target="NA">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="NA" target="OR1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="B" target="OR1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="B" target="AND1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="C" target="AND1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="OR1" target="OR2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="AND1" target="OR2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="B" target="NB">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="NB" target="OR3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="C" target="OR3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="C" target="NC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="NC" target="OR4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="D" target="OR4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="OR3" target="AND2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="OR4" target="AND2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="OR2" target="OR5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="AND2" target="OR5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="OR5" target="OUT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="&#xa;&lt;h2 style=&quot;font: 700 22px / 32px quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; margin: 32px 0px 16px; color: rgb(15, 17, 21); letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;span class=&quot;&quot;&gt;1.2 Схема → формула&lt;/span&gt;&lt;/h2&gt;&lt;p class=&quot;ds-markdown-paragraph&quot; style=&quot;margin: 16px 0px; color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;strong style=&quot;font-weight: 600;&quot;&gt;&lt;span class=&quot;&quot;&gt;Формула (после упрощения):&lt;/span&gt;&lt;/strong&gt;&lt;span class=&quot;&quot;&gt; &lt;/span&gt;&lt;span class=&quot;katex&quot; style=&quot;text-indent: 0px; text-rendering: auto; font: 1.21em / 1.2 KaTeX_Main, &amp;quot;Times New Roman&amp;quot;, serif;&quot;&gt;&lt;span class=&quot;katex-mathml&quot; style=&quot;border: 0px; clip: rect(1px, 1px, 1px, 1px); width: 1px; height: 1px; padding: 0px; position: absolute; overflow: hidden;&quot;&gt;&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mrow&gt;&lt;mi&gt;F&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mi mathvariant=&quot;normal&quot;&gt;¬&lt;/mi&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;∨&lt;/mo&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;∨&lt;/mo&gt;&lt;mi mathvariant=&quot;normal&quot;&gt;¬&lt;/mi&gt;&lt;mi&gt;C&lt;/mi&gt;&lt;mo&gt;∨&lt;/mo&gt;&lt;mi&gt;D&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/span&gt;&lt;span class=&quot;katex-html&quot; aria-hidden=&quot;true&quot; style=&quot;border-color: currentcolor;&quot;&gt;&lt;span class=&quot;base&quot; style=&quot;border-color: currentcolor; white-space: nowrap; width: min-content; position: relative; display: inline-block;&quot;&gt;&lt;span class=&quot;strut&quot; style=&quot;border-color: currentcolor; display: inline-block; height: 0.6833em;&quot;&gt;&lt;/span&gt;&lt;span class=&quot;mord mathnormal&quot; style=&quot;border-color: currentcolor; font-family: KaTeX_Math; font-style: italic; margin-right: 0.13889em;&quot;&gt;F&lt;/span&gt;&lt;span class=&quot;mspace&quot; style=&quot;border-color: currentcolor; display: inline-block; margin-right: 0.2778em;&quot;&gt;&lt;/span&gt;&lt;span class=&quot;mrel&quot; style=&quot;border-color: currentcolor;&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;mspace&quot; style=&quot;border-color: currentcolor; display: inline-block; margin-right: 0.2778em;&quot;&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;base&quot; style=&quot;border-color: currentcolor; white-space: nowrap; width: min-content; position: relative; display: inline-block;&quot;&gt;&lt;span class=&quot;strut&quot; style=&quot;border-color: currentcolor; display: inline-block; height: 0.6833em;&quot;&gt;&lt;/span&gt;&lt;span class=&quot;mord&quot; style=&quot;border-color: currentcolor;&quot;&gt;¬&lt;/span&gt;&lt;span class=&quot;mord mathnormal&quot; style=&quot;border-color: currentcolor; font-family: KaTeX_Math; font-style: italic;&quot;&gt;A&lt;/span&gt;&lt;span class=&quot;mspace&quot; style=&quot;border-color: currentcolor; display: inline-block; margin-right: 0.2222em;&quot;&gt;&lt;/span&gt;&lt;span class=&quot;mbin&quot; style=&quot;border-color: currentcolor;&quot;&gt;∨&lt;/span&gt;&lt;span class=&quot;mspace&quot; style=&quot;border-color: currentcolor; display: inline-block; margin-right: 0.2222em;&quot;&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;base&quot; style=&quot;border-color: currentcolor; white-space: nowrap; width: min-content; position: relative; display: inline-block;&quot;&gt;&lt;span class=&quot;strut&quot; style=&quot;border-color: currentcolor; display: inline-block; height: 0.6833em;&quot;&gt;&lt;/span&gt;&lt;span class=&quot;mord mathnormal&quot; style=&quot;border-color: currentcolor; font-family: KaTeX_Math; font-style: italic; margin-right: 0.05017em;&quot;&gt;B&lt;/span&gt;&lt;span class=&quot;mspace&quot; style=&quot;border-color: currentcolor; display: inline-block; margin-right: 0.2222em;&quot;&gt;&lt;/span&gt;&lt;span class=&quot;mbin&quot; style=&quot;border-color: currentcolor;&quot;&gt;∨&lt;/span&gt;&lt;span class=&quot;mspace&quot; style=&quot;border-color: currentcolor; display: inline-block; margin-right: 0.2222em;&quot;&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;base&quot; style=&quot;border-color: currentcolor; white-space: nowrap; width: min-content; position: relative; display: inline-block;&quot;&gt;&lt;span class=&quot;strut&quot; style=&quot;border-color: currentcolor; display: inline-block; height: 0.6833em;&quot;&gt;&lt;/span&gt;&lt;span class=&quot;mord&quot; style=&quot;border-color: currentcolor;&quot;&gt;¬&lt;/span&gt;&lt;span class=&quot;mord mathnormal&quot; style=&quot;border-color: currentcolor; font-family: KaTeX_Math; font-style: italic; margin-right: 0.07153em;&quot;&gt;C&lt;/span&gt;&lt;span class=&quot;mspace&quot; style=&quot;border-color: currentcolor; display: inline-block; margin-right: 0.2222em;&quot;&gt;&lt;/span&gt;&lt;span class=&quot;mbin&quot; style=&quot;border-color: currentcolor;&quot;&gt;∨&lt;/span&gt;&lt;span class=&quot;mspace&quot; style=&quot;border-color: currentcolor; display: inline-block; margin-right: 0.2222em;&quot;&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;base&quot; style=&quot;border-color: currentcolor; white-space: nowrap; width: min-content; position: relative; display: inline-block;&quot;&gt;&lt;span class=&quot;strut&quot; style=&quot;border-color: currentcolor; display: inline-block; height: 0.6833em;&quot;&gt;&lt;/span&gt;&lt;span class=&quot;mord mathnormal&quot; style=&quot;border-color: currentcolor; font-family: KaTeX_Math; font-style: italic; margin-right: 0.02778em;&quot;&gt;D&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&#xa;&#xa;" id="JuaSYGgZ4GSJRiybwIA_-6">
+          <mxCell parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1">
+            <mxGeometry height="125" width="300" x="17" y="585" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
